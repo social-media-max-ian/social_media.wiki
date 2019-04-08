@@ -1,5 +1,5 @@
 # Photo of Standup
-Insert photo here.
+![](https://i.postimg.cc/nh6xscdQ/20190408-084851.jpg)
 
 # Objectives
 Attempt to complete 2 user stories:
