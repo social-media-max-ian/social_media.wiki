@@ -9,9 +9,9 @@ Completed user stories:
 * Code failed to upload properly, CSS progress was lost.
 
 # Objectives
-Complete User Stories:
-* As a social media enthusiast, I want my name to be shown beside all of my tweets so that everyone knows when I have sent a message.
-* As an art enthusiast, I want to have lots of CSS so that my social media is enjoyable to use and look at.
+Attempt to Complete User Stories:
+1. As a social media enthusiast, I want my name to be shown beside all of my tweets so that everyone knows when I have sent a message.
+2. As an art enthusiast, I want to have lots of CSS so that my social media is enjoyable to use and look at.
 
 # Who Does What?
 * Max: Work on redoing CSS.
