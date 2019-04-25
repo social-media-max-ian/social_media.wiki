@@ -2,7 +2,7 @@
 ![](https://i.postimg.cc/ZqNxc5MX/20190410-133924.jpg)
 
 # Review of Progress
-Completed user stories:
+Completed User Stories:
 * As a photographer, I want to be able to post images so that I can show off all of my great photos.
 
 # Blocking Issues
