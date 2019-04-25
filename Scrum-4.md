@@ -16,4 +16,4 @@ Attempt to Complete User Stories:
 
 # Who Does What?
 * Max: Attempt to order posts by date.
-* Ian: Add more CSS.
+* Ian: Attempt to show date in short form and show name.
