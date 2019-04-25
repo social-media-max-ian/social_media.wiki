@@ -1,5 +1,5 @@
 # Photo of Standup
-Insert photo here
+Forgot to get a photo... again.
 
 # Review of Progress
 Completed User Stories:
