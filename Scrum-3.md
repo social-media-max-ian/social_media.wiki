@@ -2,7 +2,7 @@
 ![](https://i.postimg.cc/K8SdWrJT/20190416-150629.jpg)
 
 # Review of Progress
-Completed User Stores:
+Completed User Stories:
 * As an art enthusiast, I want to have lots of CSS so that my social media is enjoyable to use and look at.
 
 # Blocking Issues
