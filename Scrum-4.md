@@ -6,7 +6,7 @@ Completed User Stores:
 * As a gamer, I want the navigation bar to stay at the top of my screen even when I scroll down so that I have easy access to the buttons on the nav bar.
 
 # Blocking Issues
-*Cannot figure out how to order posts by date.
+* Cannot figure out how to order posts by date.
 
 # Objectives
 Attempt to Complete User Stories:
