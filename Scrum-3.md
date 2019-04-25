@@ -1,5 +1,5 @@
 # Photo of Standup
-Insert photo here
+![](https://i.postimg.cc/K8SdWrJT/20190416-150629.jpg)
 
 # Review of Progress
 Completed User Stores:
