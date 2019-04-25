@@ -2,7 +2,7 @@
 Insert photo here
 
 # Review of Progress
-Completed User Stores:
+Completed User Stories:
 * As an active social media user, I want the date to be shown in short form, so that I don’t have a huge line of text on my busy screen.
 * As a social media enthusiast, I want my name to be shown beside all of my tweets so that everyone knows when I have sent a message.
 
