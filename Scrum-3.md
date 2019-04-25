@@ -6,7 +6,7 @@ Completed User Stores:
 * As an art enthusiast, I want to have lots of CSS so that my social media is enjoyable to use and look at.
 
 # Blocking Issues
-None
+* None
 
 # Objectives
 Attempt to Complete User Stories:
