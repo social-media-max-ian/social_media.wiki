@@ -11,4 +11,4 @@
 6. As an art enthusiast, I want my social media to have lots of CSS so that it is enjoyable to look at and use.
 
 # Burndown Chart
-![](https://postimg.cc/DSrfHYQQ)
+![](https://i.postimg.cc/8z3FF2jY/Screen-Shot-2019-04-25-at-1-50-59-PM.png)
