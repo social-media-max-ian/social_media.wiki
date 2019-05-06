@@ -9,5 +9,6 @@ Ian:
 4. As a user, I want to be able to reply to posts, so that I can voice my opinions and debate.
 5. As a user, I want to be able to follow people, so that I can see when and what they post.
 6. As a user, I want a search function so that I can search for certain information on the page.
+7. As a user, I want to be able to customize my profile so that I can add information about myself.
 
 # Burndown Chart
