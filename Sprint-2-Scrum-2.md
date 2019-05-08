@@ -7,6 +7,7 @@ Completed User Stories:
 # Blocking Issues
 Could Not Complete User Story:
 * As a developer, I want a sign in page, so that my site looks more professional.
+* As a user, I want to be able to customize my profile so that I can add information about myself.
 
 # Objectives
 Attempt to Complete User Stories:
