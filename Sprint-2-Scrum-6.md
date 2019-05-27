@@ -2,7 +2,7 @@
 
 # Review of Progress
 Completed User Story:
-*As a user, I want to be able to customize my profile so that I can add information about myself.
+* As a user, I want to be able to customize my profile so that I can add information about myself.
 
 # Blocking Issues
 Like function still had minor bugs.
