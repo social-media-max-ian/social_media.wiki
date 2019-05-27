@@ -12,4 +12,4 @@ Ian:
 7. As a user, I want to be able to customize my profile so that I can add information about myself.
 
 # Burndown Chart
-<img src="https://postimg.cc/fShHMJGT">
+<img src="https://i.postimg.cc/prm3Yjk8/Screen-Shot-2019-05-27-at-7-33-23-AM.png">
