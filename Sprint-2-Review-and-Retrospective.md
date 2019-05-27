@@ -2,7 +2,7 @@
 <h3>Demo minimum viable product</h3>
 <a href="https://social-media-max-ian.github.io/social_media/#">You can check out the site here!</a>
 <h3>Humble brag about code / design</h3>
-![](https://i.postimg.cc/xdy3NZPb/Screen-Shot-2019-05-27-at-7-23-46-AM.png)
+<img src="https://i.postimg.cc/xdy3NZPb/Screen-Shot-2019-05-27-at-7-23-46-AM.png">
 <h3>Sprint retrospective on process / group work</h3>
 <ul>
 <li><b>Good</b></li>
